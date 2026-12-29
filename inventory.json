@@ -1,62 +1,22 @@
 {
   "format": "pramodel-manager-backup",
-  "version": 2,
-  "exportedAt": "2026-12-29T06:49:33.010Z",
-  "grades": [
-    {
-      "name": "PG",
-      "color": "#f59e0b"
-    },
-    {
-      "name": "MG",
-      "color": "#3b82f6"
-    },
-    {
-      "name": "MGSD",
-      "color": "#a855f7"
-    },
-    {
-      "name": "RG",
-      "color": "#06b6d4"
-    },
-    {
-      "name": "HG",
-      "color": "#10b981"
-    },
-    {
-      "name": "SD",
-      "color": "#eab308"
-    },
-    {
-      "name": "중국제",
-      "color": "#ef4444"
-    },
-    {
-      "name": "걸프라",
-      "color": "#ec4899"
-    },
-    {
-      "name": "레진",
-      "color": "#8b5cf6"
-    },
-    {
-      "name": "컨버지",
-      "color": "#14b8a6"
-    },
-    {
-      "name": "별도 미조립",
-      "color": "#64748b"
-    },
-    {
-      "name": "아티팩트",
-      "color": "#f97316"
-    },
-    {
-      "name": "식완",
-      "color": "#84cc16"
-    }
-  ],
+  "version": 1,
+  "updatedAt": "2026-12-29T07:08:35.294Z",
   "items": [
+    {
+      "id": 133,
+      "category": "MG",
+      "name": "테스트",
+      "note": "",
+      "price": null,
+      "working": false,
+      "assembled": false,
+      "assemblyDate": "",
+      "painted": false,
+      "lined": false,
+      "decaled": false,
+      "finished": false
+    },
     {
       "id": 132,
       "category": "HG",
@@ -2011,6 +1971,60 @@
       "working": true,
       "assemblyDate": "",
       "workLinks": []
+    }
+  ],
+  "grades": [
+    {
+      "name": "PG",
+      "color": "#f59e0b"
+    },
+    {
+      "name": "MG",
+      "color": "#3b82f6"
+    },
+    {
+      "name": "MGSD",
+      "color": "#a855f7"
+    },
+    {
+      "name": "RG",
+      "color": "#06b6d4"
+    },
+    {
+      "name": "HG",
+      "color": "#10b981"
+    },
+    {
+      "name": "SD",
+      "color": "#eab308"
+    },
+    {
+      "name": "중국제",
+      "color": "#ef4444"
+    },
+    {
+      "name": "걸프라",
+      "color": "#ec4899"
+    },
+    {
+      "name": "레진",
+      "color": "#8b5cf6"
+    },
+    {
+      "name": "컨버지",
+      "color": "#14b8a6"
+    },
+    {
+      "name": "별도 미조립",
+      "color": "#64748b"
+    },
+    {
+      "name": "아티팩트",
+      "color": "#f97316"
+    },
+    {
+      "name": "식완",
+      "color": "#84cc16"
     }
   ]
 }
