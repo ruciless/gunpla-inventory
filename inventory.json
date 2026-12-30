@@ -1,7 +1,7 @@
 {
   "format": "pramodel-manager-backup",
   "version": 1,
-  "updatedAt": "2026-12-30T05:41:07.792Z",
+  "updatedAt": "2026-12-30T05:44:22.104Z",
   "items": [
     {
       "id": 136,
@@ -1876,9 +1876,9 @@
       "price": null,
       "assembled": true,
       "painted": true,
-      "lined": false,
+      "lined": true,
       "decaled": true,
-      "finished": false,
+      "finished": true,
       "working": false,
       "assemblyDate": "",
       "workLinks": []
