@@ -1,8 +1,22 @@
 {
   "format": "pramodel-manager-backup",
   "version": 1,
-  "updatedAt": "2026-12-30T05:40:27.136Z",
+  "updatedAt": "2026-12-30T05:40:34.160Z",
   "items": [
+    {
+      "id": 134,
+      "category": "RG",
+      "name": "하이뉴 건담",
+      "note": "",
+      "price": null,
+      "working": false,
+      "assembled": true,
+      "assemblyDate": "",
+      "painted": false,
+      "lined": false,
+      "decaled": false,
+      "finished": false
+    },
     {
       "id": 133,
       "category": "RG",
