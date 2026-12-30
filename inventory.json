@@ -1,8 +1,22 @@
 {
   "format": "pramodel-manager-backup",
   "version": 1,
-  "updatedAt": "2026-12-30T00:42:25.012Z",
+  "updatedAt": "2026-12-30T01:31:31.354Z",
   "items": [
+    {
+      "id": 136,
+      "category": "MG",
+      "name": "testtest",
+      "note": "",
+      "price": null,
+      "working": false,
+      "assembled": false,
+      "assemblyDate": "",
+      "painted": false,
+      "lined": false,
+      "decaled": false,
+      "finished": false
+    },
     {
       "id": 135,
       "category": "MG",
@@ -15,7 +29,8 @@
       "painted": false,
       "lined": false,
       "decaled": false,
-      "finished": false
+      "finished": false,
+      "workLinks": []
     },
     {
       "id": 134,
@@ -29,7 +44,8 @@
       "painted": false,
       "lined": false,
       "decaled": false,
-      "finished": false
+      "finished": false,
+      "workLinks": []
     },
     {
       "id": 133,
