@@ -1,8 +1,22 @@
 {
   "format": "pramodel-manager-backup",
   "version": 1,
-  "updatedAt": "2026-12-30T05:40:34.160Z",
+  "updatedAt": "2026-12-30T05:40:44.973Z",
   "items": [
+    {
+      "id": 135,
+      "category": "RG",
+      "name": "뉴 건담",
+      "note": "",
+      "price": null,
+      "working": false,
+      "assembled": false,
+      "assemblyDate": "",
+      "painted": false,
+      "lined": false,
+      "decaled": false,
+      "finished": false
+    },
     {
       "id": 134,
       "category": "RG",
