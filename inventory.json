@@ -1,8 +1,22 @@
 {
   "format": "pramodel-manager-backup",
   "version": 1,
-  "updatedAt": "2026-12-30T05:40:44.973Z",
+  "updatedAt": "2026-12-30T05:40:51.897Z",
   "items": [
+    {
+      "id": 136,
+      "category": "RG",
+      "name": "뉴건담 후쿠오카",
+      "note": "",
+      "price": null,
+      "working": false,
+      "assembled": true,
+      "assemblyDate": "",
+      "painted": false,
+      "lined": false,
+      "decaled": false,
+      "finished": false
+    },
     {
       "id": 135,
       "category": "RG",
