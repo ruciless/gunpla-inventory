@@ -1,8 +1,22 @@
 {
   "format": "pramodel-manager-backup",
   "version": 1,
-  "updatedAt": "2026-12-31T02:39:28.361Z",
+  "updatedAt": "2026-12-31T02:39:48.229Z",
   "items": [
+    {
+      "id": 137,
+      "category": "MG",
+      "name": "ㅅㅅ",
+      "note": "",
+      "price": null,
+      "working": false,
+      "assembled": false,
+      "assemblyDate": "",
+      "painted": false,
+      "lined": false,
+      "decaled": false,
+      "finished": false
+    },
     {
       "id": 136,
       "category": "RG",
